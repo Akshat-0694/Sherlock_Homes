@@ -2,7 +2,7 @@
 # Offroad Semantic Scene Segmentation
 ### Parallax × GDG Kurukshetra — The Mahabharat of Codes
 
-**Model:** DeepLab V3 + EfficientNet-B4 Backbone  
+**Model:** DeepLab V3 + EfficientNet-B4 
 **Framework:** TensorFlow 1.10.1  
 **Dataset:** FalconEditor Digital Twin (Synthetic Desert)  
 **Evaluation Metric:** Mean IoU (Intersection over Union)  
